@@ -1,0 +1,17 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+node_modules/
+.cache/
+models/
+checkpoints/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.wav
+*.mp3
+dist/
+build/
